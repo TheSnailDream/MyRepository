@@ -1,0 +1,32 @@
+{
+  "groups": [
+    {
+      "name": "jwt",
+      "type": "com.supermarketmaster.util.JwtUtil",
+      "sourceType": "com.supermarketmaster.util.JwtUtil"
+    }
+  ],
+  "properties": [
+    {
+      "name": "jwt.expiration",
+      "type": "java.lang.Long",
+      "sourceType": "com.supermarketmaster.util.JwtUtil"
+    },
+    {
+      "name": "jwt.header",
+      "type": "java.lang.String",
+      "sourceType": "com.supermarketmaster.util.JwtUtil"
+    },
+    {
+      "name": "jwt.refresh-expiration",
+      "type": "java.lang.Long",
+      "sourceType": "com.supermarketmaster.util.JwtUtil"
+    },
+    {
+      "name": "jwt.secret",
+      "type": "java.lang.String",
+      "sourceType": "com.supermarketmaster.util.JwtUtil"
+    }
+  ],
+  "hints": []
+}

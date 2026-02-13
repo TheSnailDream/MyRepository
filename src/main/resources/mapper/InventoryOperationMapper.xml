@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.supermarketmaster.mapper.InventoryOperationMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="BaseResultMap" type="com.supermarketmaster.entity.InventoryOperation">
+        <id column="id" property="id" />
+        <result column="goods_id" property="goodsId" />
+        <result column="operation_type" property="operationType" />
+        <result column="quantity" property="quantity" />
+        <result column="before_stock" property="beforeStock" />
+        <result column="after_stock" property="afterStock" />
+        <result column="operator_id" property="operatorId" />
+        <result column="remark" property="remark" />
+        <result column="deleted" property="deleted" />
+        <result column="create_time" property="createTime" />
+        <result column="update_time" property="updateTime" />
+    </resultMap>
+
+    <!-- 通用查询结果列 -->
+    <sql id="Base_Column_List">
+        id, goods_id, operation_type, quantity, before_stock, after_stock, operator_id, remark, deleted, create_time, update_time
+    </sql>
+
+</mapper>

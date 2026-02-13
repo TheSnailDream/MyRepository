@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.supermarketmaster.mapper.GoodsMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="BaseResultMap" type="com.supermarketmaster.entity.Goods">
+        <id column="id" property="id" />
+        <result column="name" property="name" />
+        <result column="barcode" property="barcode" />
+        <result column="category_id" property="categoryId" />
+        <result column="purchase_price" property="purchasePrice" />
+        <result column="selling_price" property="sellingPrice" />
+        <result column="stock" property="stock" />
+        <result column="safety_stock" property="safetyStock" />
+        <result column="unit" property="unit" />
+        <result column="spec" property="spec" />
+        <result column="image" property="image" />
+        <result column="description" property="description" />
+        <result column="status" property="status" />
+        <result column="deleted" property="deleted" />
+        <result column="create_time" property="createTime" />
+        <result column="update_time" property="updateTime" />
+    </resultMap>
+
+    <!-- 通用查询结果列 -->
+    <sql id="Base_Column_List">
+        id, name, barcode, category_id, purchase_price, selling_price, stock, safety_stock, unit, spec, image, description, status, deleted, create_time, update_time
+    </sql>
+
+</mapper>
